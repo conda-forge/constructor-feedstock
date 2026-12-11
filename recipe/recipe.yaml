@@ -47,7 +47,7 @@ requirements:
     - if: win
       then:
         - nsis >=3.08
-        - briefcase >=0.4.3
+        - briefcase >=0.4.6
         - tomli-w >=1.2.0
   run_constraints:
     - if: unix
