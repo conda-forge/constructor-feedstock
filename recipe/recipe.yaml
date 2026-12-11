@@ -11,8 +11,6 @@ package:
 source:
   url: https://github.com/conda/constructor/archive/${{ version }}.tar.gz
   sha256: 777ac0e212fe1f990f74c73837eadf49c999e3b176a116d311a1ebd608841ea4
-  patches:
-    - 0001-remove-ruamel-yaml-upper-bound.patch
 
 build:
   number: 0
